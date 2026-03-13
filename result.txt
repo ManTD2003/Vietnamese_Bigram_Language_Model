@@ -1,0 +1,27 @@
+Đang trích xuất và gộp nội dung văn bản...
+Tổng dung lượng văn bản: 232,797,630 ký tự.
+Đang tiền xử lý dữ liệu và huấn luyện mô hình...
+Số câu: 2,075,765.
+Kích thước từ vựng (V): 296,405.
+
+==================================================
+
+--- ĐÁNH GIÁ XÁC SUẤT: 'Hôm nay trời đẹp lắm' ---
+  P(hôm        | <s>       ) = 1.424856e-04
+  P(nay        | hôm       ) = 1.895079e-03
+  P(trời       | nay       ) = 1.181331e-05
+  P(đẹp        | trời      ) = 2.583971e-05
+  P(lắm        | đẹp       ) = 1.973379e-05
+  P(</s>       | lắm       ) = 9.748260e-04
+
+Xác suất thô P(Câu) = 1.5856058396e-24
+
+Xác suất Log2(Câu)  = -79.0612
+
+==================================================
+--- SINH CÂU TỰ ĐỘNG ---
+Câu 1: ngày sinh ra địa điểm học dị giáo dục vnch vì đây đã biết viết
+Câu 2: ở việt nam chiếu theo điều kiện phát âm nhạc truyền thống về khoảng ngày
+Câu 3: ở ngôi hán trung học đã tự mình muốn người dân chúng
+Câu 4: đại tá
+Câu 5: từ biển đảo suối với sản thì lễ chính phủ howard thật là một đô
